@@ -10,7 +10,7 @@ It shall NOT be edited by hand.
 
 Self-hosted sync server for the Obsidian LiveSync plugin
 
-[![Version: 3.3.3~ynh1](https://img.shields.io/badge/Version-3.3.3~ynh1-rgb(18,138,11)?style=for-the-badge)](https://ci-apps.yunohost.org/ci/apps/obsidian-livesync/)
+![Version: 3.3.3~ynh1](https://img.shields.io/badge/Version-3.3.3~ynh1-rgb(18,138,11)?style=for-the-badge)
 
 <div align="center">
 <a href="https://apps.yunohost.org/app/obsidian-livesync"><img height="100px" src="https://github.com/YunoHost/yunohost-artwork/raw/refs/heads/main/badges/neopossum-badges/badge_more_info_on_the_appstore.svg"/></a>
@@ -23,8 +23,6 @@ Self-hosted sync server for the Obsidian LiveSync plugin
 ![Screenshot of Obsidian LiveSync](./doc/screenshots/connection-method.png)
 
 ## 📦 Developer info
-
-[![Automatic tests level](https://apps.yunohost.org/badge/cilevel/obsidian-livesync)](https://ci-apps.yunohost.org/ci/apps/obsidian-livesync/)
 
 🛠️ Upstream Obsidian LiveSync repository: <https://github.com/vrtmrz/obsidian-livesync>
 
